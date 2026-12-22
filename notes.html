@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Notes</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Foreground screen -->
+  <div id="home" class="screen">
+    <header>
+      <span id="timer">00:00:00</span>
+      <button id="reset" type="button" aria-label="Reset timer">&#8634;</button>
+    </header>
+
+    <!-- Only this area counts touches. Buttons are kept outside it. -->
+    <main id="pad">
+      <p id="count">0</p>
+      <p class="text">The morning was quiet. A thin light came through the window and rested on the table, where an old book lay open. Outside, the leaves moved a little, and then were still.</p>
+    </main>
+
+    <footer>
+      <button id="open" type="button" aria-label="Statistics">&middot;</button>
+    </footer>
+  </div>
+
+  <!-- Statistics screen -->
+  <div id="stats" class="screen" hidden>
+    <header><button id="back" type="button">Back</button></header>
+    <dl>
+      <dt>Total rounds</dt>    <dd id="rounds">0</dd>
+      <dt>Today's touches</dt> <dd id="today">0</dd>
+      <dt>Total touches</dt>   <dd id="total">0</dd>
+    </dl>
+  </div>
+
+  <p id="warning" hidden>Cannot save in this browser. Counts will be lost on closing.</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
